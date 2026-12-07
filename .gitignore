@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.tools/
+*.log
+expo-go-qr.png
+.env
+android/
+ios/
+dist-*/
+expo-go.log
